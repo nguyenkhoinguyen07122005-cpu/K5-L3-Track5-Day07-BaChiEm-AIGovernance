@@ -41,5 +41,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @daothithuphuong-1801
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phụ trách và commit 3 lượt, Lượt 3: chuyển 4 nguyên tắc mơ hồ thành Y1–Y4 có chỉ số, ngưỡng, owner và nhịp kiểm, ví dụ tỷ số duyệt giữa các nhóm ≥ 0,8 và 100% đề xuất từ chối phải có người xem xét. Lượt 6: lập danh mục A01–A14 gồm 10 hệ thống AI và 4 quy tắc viết tay; phân loại 14 phản hồi khảo sát thành 7 chính thức, 4 shadow AI, 2 trùng lặp và 1 còn tranh luận. Lượt 9: tổng hợp kết quả của nhóm vào `lab-7.md` và viết mục Quản trị AI của Charter.
+- Điều học được: Mình nhận ra rằng một nguyên tắc như "công bằng" chỉ kiểm được khi nói rõ đo cái gì, bao nhiêu là đạt và ai chịu trách nhiệm. Phần khảo sát cho mình thấy rủi ro AI không chỉ nằm ở hệ thống lớn: một tiện ích lập trình chưa ai duyệt có thể làm lộ chuỗi kết nối cơ sở dữ liệu và có điểm rủi ro cao nhất trong sổ rủi ro (20). Mình cũng hiểu rằng quy tắc viết tay như loại hồ sơ trên 60 tuổi không phải AI nhưng vẫn có thể phân biệt đối xử, nên vẫn cần ghi vào danh mục và rà soát.

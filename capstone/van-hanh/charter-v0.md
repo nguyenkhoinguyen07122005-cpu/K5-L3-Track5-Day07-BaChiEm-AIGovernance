@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm BaChiEm
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–6 từ fork Ngày 6, kể cả phần sửa theo phản hồi Checkpoint 1. Ngày 7 điền mục "Quản trị AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 
@@ -68,13 +68,16 @@
 
 ## Quản trị AI
 
-Điền ở Ngày 7.
+- **Danh mục và ưu tiên:** [danh mục](../khung-ai/danh-muc-ai.csv) có 10 hệ thống AI (4 là shadow AI) và 4 quy tắc viết tay; 4 hệ thống AI có tác động cao là A05, A08, A10, A11. Ưu tiên quản trị DriverFast (A10) vì ảnh hưởng cơ hội việc làm của ứng viên và có 4 trong 11 rủi ro của [sổ rủi ro](../../ngay-07/risk-register.csv), đều từ 15 điểm trở lên. Riêng trợ lý lập trình shadow (A11) có điểm rủi ro cao nhất (20) nên dừng dùng ngay và đổi mọi chuỗi kết nối đã lộ trong 24 giờ.
+- **Kiểm soát dữ liệu Ngày 3–6 được dùng lại** ([vòng đời AI](../../ngay-07/vong-doi.csv)): định hình có K6 (cơ sở pháp lý, đồng ý) và K7 (DPIA); dữ liệu có K1 (catalog, lineage), K2 (chất lượng), K3 (phân loại trường), K4 (truy cập), K6 và K8 (yêu cầu của chủ thể); xây dựng có K1 và K3; giám sát có K8; thu hồi có K5 (lưu giữ, tiêu hủy). Không kiểm soát cũ nào phủ giai đoạn kiểm định và triển khai.
+- **Kiểm soát mới riêng cho AI:** M1 kiểm định độ chính xác và công bằng theo quy tắc bốn phần năm, ở giai đoạn kiểm định và giám sát; M2 bảo đảm con người có quyền xem xét, đảo đề xuất của AI và ứng viên được thông báo, khiếu nại, ở giai đoạn triển khai và giám sát.
+- **Bắt buộc có datasheet:** không tập dữ liệu nào được dùng để huấn luyện khi chưa có datasheet đủ 7 mục, được Trưởng phòng Tuyển dụng tài xế (với DriverFast; hệ thống khác là owner trong danh mục) và Trưởng phòng Pháp chế duyệt. [Datasheet của DriverFast](../../ngay-07/datasheet.md) hiện kết luận `CHUA_DUNG_DUOC`; chỉ xem xét lại khi đạt Y5 và Y6.
+- **Thuộc tính giữ riêng để kiểm định:** `gioi_tinh`, `tuoi`, `hon_nhan` và `khu_vuc` ở `KIEM_DINH`, không vào mô hình ([quyết định thuộc tính](../../ngay-07/quyet-dinh-thuoc-tinh.csv)). Mô hình chỉ nhận `loai_xe`, `so_vi_pham`, `diem_bai_test`.
+- **Bốn yêu cầu kiểm được theo nguyên tắc AI của OECD** ([chi tiết](../../ngay-07/yeu-cau-kiem-duoc.csv)):
 
-> Thay dòng "Điền ở Ngày 7." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Số hệ thống AI trong danh mục, số hệ thống tác động cao, hệ thống ưu tiên quản trị trước và vì sao: <link capstone/khung-ai/danh-muc-ai.csv>
-> - Kiểm soát của quản trị dữ liệu (Ngày 3–6) được dùng lại ở giai đoạn nào của vòng đời AI: <link ngay-07/vong-doi.csv>
-> - Kiểm soát mới riêng cho AI và giai đoạn của nó (ví dụ kiểm định trước phát hành, giám sát trôi dạt): <...>
-> - Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: <link ngay-07/datasheet.md>
-> - Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: <link ngay-07/quyet-dinh-thuoc-tinh.csv>
-> - Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): <link ngay-07/yeu-cau-kiem-duoc.csv>
+| Mã | Chỉ số | Ngưỡng | Owner | Nhịp kiểm |
+|---|---|---|---|---|
+| Y1 | Tỷ số tỷ lệ được đề xuất duyệt của từng nhóm so với nhóm cao nhất | ≥ 0,8 ở mọi nhóm giới tính, tuổi, khu vực | Trưởng phòng Tuyển dụng | Mỗi phiên bản |
+| Y2 | Tỷ lệ ứng viên bị từ chối nhận đủ lý do, thông tin có AI tham gia và cách khiếu nại | 100% trong 3 ngày làm việc | Trưởng phòng Tuyển dụng | Hằng tháng |
+| Y3 | Mức giảm của tỷ lệ khớp với kết quả chấm lại độc lập so với lúc kiểm định | ≤ 5 điểm phần trăm | Giám đốc Vận hành | Hằng tháng |
+| Y4 | Tỷ lệ đề xuất từ chối có người xem xét; tỷ lệ khiếu nại được trả lời đúng hạn | 100%; trong 5 ngày làm việc | Trưởng phòng Tuyển dụng | Hằng tháng |
