@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | @nguyenkhoinguyen07122005-cpu | | | Lượt 1 (Chu trình 1, vòng đời AI) · Lượt 4 (Lab A bước 1–3: nguồn gốc, thuộc tính) · Lượt 7 (Lab B bước 8: phân loại theo Luật 134) |
-| 2 | @ngocsangnguyen | | | Lượt 2 (Chu trình 2, rủi ro AI) · Lượt 5 (Lab A bước 2, 4–5: datasheet, kết luận, Y5–Y6) · Lượt 8 (Lab B bước 9: risk register) |
-| 3 | @daothithuphuong-1801 | | | Lượt 3 (Chu trình 3, Y1–Y4) · Lượt 6 (Lab B bước 7: khảo sát, shadow AI) · Lượt 9 (ghi chép lab-7.md, mục Quản trị AI của Charter) |
+| 1 | @nguyenkhoinguyen07122005-cpu |Nguyễn Khôi Nguyên |2A202603453 | Lượt 1 (Chu trình 1, vòng đời AI) · Lượt 4 (Lab A bước 1–3: nguồn gốc, thuộc tính) · Lượt 7 (Lab B bước 8: phân loại theo Luật 134) |
+| 2 | @ngocsangnguyen |Nguyễn Ngọc Sang |2A202603444 | Lượt 2 (Chu trình 2, rủi ro AI) · Lượt 5 (Lab A bước 2, 4–5: datasheet, kết luận, Y5–Y6) · Lượt 8 (Lab B bước 9: risk register) |
+| 3 | @daothithuphuong-1801 |Đào Thị Thu Phương |2A202603457 | Lượt 3 (Chu trình 3, Y1–Y4) · Lượt 6 (Lab B bước 7: khảo sát, shadow AI) · Lượt 9 (ghi chép lab-7.md, mục Quản trị AI của Charter) |
 
 ## Vai trong ba chu trình và Lab 7
 
