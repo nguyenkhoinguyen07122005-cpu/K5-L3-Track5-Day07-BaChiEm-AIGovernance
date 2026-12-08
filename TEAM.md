@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 07
 
 - **Tên nhóm** BaChiEm
-- **Lớp**
+- **Lớp** L3
 - **Nhóm đọc chéo datasheet của chúng tôi**
 
 ## Thành viên
