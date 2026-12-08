@@ -23,7 +23,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Chu trình 1 · vòng đời AI | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen | @daothithuphuong-1801 |
 | Chu trình 2 · rủi ro AI | @ngocsangnguyen | @daothithuphuong-1801 | @nguyenkhoinguyen07122005-cpu |
 | Chu trình 3 · yêu cầu kiểm được | @daothithuphuong-1801 | @nguyenkhoinguyen07122005-cpu | @ngocsangnguyen |
-| Lab 7 | xoay theo lượt 4–9 (xem `PHAN-CONG.md`) | | |
+| Lab 7 | @nguyenkhoinguyen07122005-cpu (lượt 4, 7) · @ngocsangnguyen (lượt 5, 8) · @daothithuphuong-1801 (lượt 6, 9) | @ngocsangnguyen (lượt 4, 7) · @daothithuphuong-1801 (lượt 5, 8) · @nguyenkhoinguyen07122005-cpu (lượt 6, 9) | @daothithuphuong-1801 (lượt 4, 7) · @nguyenkhoinguyen07122005-cpu (lượt 5, 8) · @ngocsangnguyen (lượt 6, 9) |
 
 ## INDIVIDUAL
 
