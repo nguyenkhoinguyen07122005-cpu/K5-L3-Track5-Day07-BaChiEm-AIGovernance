@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Điều khoản “cải thiện dịch vụ” không nêu rõ mục đích huấn luyện mô hình nên chưa đáp ứng yêu cầu đồng ý theo từng mục đích; nhãn do nhân viên tuyển dụng CaseCo gán, tương quan +0,42 chưa đủ chứng minh nhãn phản ánh đúng tiêu chí tuyển dụng.",,Chỉ nên sử dụng khi có căn cứ hợp pháp và sự đồng ý phù hợp cho mục đích huấn luyện.
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng, không bật sẵn và ghi rõ huấn luyện mô hình; nhãn do nhân viên tuyển dụng CaseCo gán, tương quan +0,40 tương đối phù hợp nhưng vẫn cần kiểm tra tiêu chí.",phan_doi_huan_luyen=co,Chỉ giữ hồ sơ có đồng ý và loại hồ sơ đã phản đối; vẫn cần kiểm tra tiêu chí gán nhãn.
+S2_MOI_GIOI,LOAI,"Không có bằng chứng đồng ý cho mục đích huấn luyện, mục đích thu thập ban đầu không rõ và việc mua dữ liệu không tự động cho phép CaseCo dùng lại; công ty môi giới tự gán nhãn, tương quan −0,11 cho thấy nhãn gần như không phản ánh năng lực qua bài test.",,Cần có căn cứ pháp lý và sự đồng ý hợp lệ cho mục đích mới nhưng hiện chưa có.
+S3_DOI_TAC,LOAI,"Hợp đồng chỉ ghi dữ liệu phục vụ vận hành, không bao gồm huấn luyện mô hình; hãng cũ dùng tiêu chí khác CaseCo nên dù tương quan +0,38, nhãn không thể mặc nhiên dùng làm nhãn chuẩn cho DriverFast.",,Muốn chuyển sang mục đích huấn luyện phải có căn cứ pháp lý và sự đồng ý phù hợp.
