@@ -31,8 +31,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nguyenkhoinguyen07122005-cpu
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Lập fork, bảng phân công và hướng dẫn cho nhóm. Gõ và commit 3 lượt: lượt 1 vòng đời AI (đặt K1–K8, thêm M1 kiểm định công bằng theo quy tắc bốn phần năm và M2 quyền con người đảo đề xuất); lượt 4 chọn nguồn (giữ S1B_APP, lọc 23 hồ sơ đã phản đối, còn 977 hồ sơ) và quyết định 15 cột (giữ giới tính, tuổi, hôn nhân, khu vực ở KIEM_DINH; bỏ thiet_bi và nam_kinh_nghiem vì là biến đại diện); lượt 7 phân loại 10 hệ thống AI theo Luật 134, NĐ 142 và QĐ 33/2026.
+- Điều học được: Mình nhận ra rằng quản trị dữ liệu tốt chưa đồng nghĩa với quản trị AI tốt: cần kiểm định và giám sát mô hình, kiểm tra cả những biến đại diện có thể gây thiên lệch, đồng thời không được nhầm lẫn giữa mức rủi ro theo luật và tác động thực tế của AI lên con người.
 
 ### @ngocsangnguyen
 
