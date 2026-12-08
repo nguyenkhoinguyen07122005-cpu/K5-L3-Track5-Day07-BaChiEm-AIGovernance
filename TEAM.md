@@ -36,8 +36,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ngocsangnguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Phân tích 6 sự cố ở lượt 2, xác định loại rủi ro, giai đoạn phát sinh và kiểm soát cần có. Ở lượt 5, viết datasheet dựa trên 977 hồ sơ sau lọc, kết luận CHUA_DUNG_DUOC và xây dựng Y5–Y6 có chỉ số, ngưỡng, owner, tần suất kiểm tra. Ở lượt 8, lập 11 rủi ro trên 8 hệ thống, bao gồm DriverFast và cả 4 công cụ shadow; đối chiếu bằng chứng, người chịu trách nhiệm và kiểm soát với danh mục hệ thống. Số liệu và hình thức được đối chiếu bằng các script của bài lab.
+- Điều học được: Mình nhận ra rằng bỏ giới tính khỏi đầu vào chưa đủ để mô hình hết thiên lệch: tên đệm có Cramér's V với giới là 1,00, còn tỷ số duyệt theo tuổi và khu vực chỉ đạt 0,77 và 0,66. Vì vậy cần kiểm tra cả nhãn lịch sử và biến đại diện, giữ thuộc tính nhạy cảm riêng để kiểm định, đồng thời chuyển nguyên tắc công bằng và quyền riêng tư thành yêu cầu đo được có người chịu trách nhiệm.
 
 ### @daothithuphuong-1801
 
